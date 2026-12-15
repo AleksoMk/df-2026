@@ -1,5 +1,5 @@
 #!/bin/bash
-if [ $(($1 % 2 )) -eq 0]; then
+if [ $(( $1 % 2 )) -eq 0 ]; then
     echo "Чётное"
 else
     echo "Нечётное"
